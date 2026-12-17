@@ -125,7 +125,7 @@ const Home: React.FC = () => {
   const defaultContent = languageMap.en as HomeContent;
   const [showVideo, setShowVideo] = useState(false);
 
-  const pageContent = useMemo(() => {
+  const pageContent = useMemo<HomeContent>(() => {
     return languageMap[currentLanguage?.code as keyof typeof languageMap] || defaultContent;
   }, [currentLanguage?.code]);
 
